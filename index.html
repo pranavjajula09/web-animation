@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive Website Animations " />
+  <title>Interactive Website Animations</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Dynamic Mouse Glow -->
+  <div id="mouse-glow"></div>
+
+  <!-- ── NAVIGATION ─────────────────────────────────────────────────── -->
+  <nav id="navbar">
+    <div class="nav-content">
+      <a href="#top" class="nav-brand">
+        <span>PRO</span> Interactive Website Animations
+      </a>
+      <ul class="nav-links">
+        <li><a href="#transitions" class="nav-link">Transitions</a></li>
+        <li><a href="#keyframes" class="nav-link">Keyframes</a></li>
+        <li><a href="#scroll" class="nav-link">Scroll</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="top">
+
+    <!-- ── HERO ────────────────────────────────────────────────────── -->
+    <header class="hero">
+      <div class="container">
+        <div class="hero-pill">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="6" cy="6" r="6" fill="#06B6D4" fill-opacity="0.3" />
+            <circle cx="6" cy="6" r="3" fill="#06B6D4" />
+          </svg>
+          High-Performance Web Motion
+        </div>
+        <h1 class="hero-title">
+          <span>Interactive</span><br>Website Animations
+        </h1>
+        <p class="hero-desc">
+          A premium developer showcase of the core building blocks for the modern web.
+          Moving beyond basic boxes into fluid, cinematic user experiences using pure CSS.
+        </p>
+      </div>
+    </header>
+
+    <!-- ── TRANSITIONS ────────────────────────────────────────────── -->
+    <section id="transitions" class="section">
+      <div class="container">
+        <div class="section-label">
+          <span class="label-mono">Module 01</span>
+          <h2 class="section-title">Fluid Transitions</h2>
+        </div>
+
+        <div class="demo-grid">
+          <!-- Demo 1: Smooth Fluid -->
+          <article class="demo-card reveal-item">
+            <div class="demo-card__header">
+              <h3 class="demo-card__title">Magnetic Fluidity</h3>
+              <span class="demo-card__tag">bezier-spring</span>
+            </div>
+            <div class="demo-card__stage">
+              <div class="fluid-box" id="fluid-box"></div>
+            </div>
+            <div class="code-box">
+              <code>transition: 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);</code>
+            </div>
+          </article>
+
+          <!-- Demo 2: Glass Morph -->
+          <article class="demo-card reveal-item">
+            <div class="demo-card__header">
+              <h3 class="demo-card__title">Glass Background</h3>
+              <span class="demo-card__tag">backdrop-filter</span>
+            </div>
+            <div class="demo-card__stage"
+              style="background: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=400') center/cover;">
+              <div class="glass-demo-el">Hover for Blur</div>
+            </div>
+            <div class="code-box">
+              <code>transition: backdrop-filter 0.4s ease;
+backdrop-filter: blur(0px);</code>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── KEYFRAMES ──────────────────────────────────────────────── -->
+    <section id="keyframes" class="section section--alt">
+      <div class="container">
+        <div class="section-label">
+          <span class="label-mono">Module 02</span>
+          <h2 class="section-title">Motion Cycles</h2>
+        </div>
+
+        <div class="demo-grid">
+          <!-- Demo 3: Floating Orbs -->
+          <article class="demo-card reveal-item">
+            <div class="demo-card__header">
+              <h3 class="demo-card__title">Sinusoidal Floating</h3>
+              <span class="demo-card__tag">@keyframes</span>
+            </div>
+            <div class="demo-card__stage">
+              <div class="orb" style="top: 20%; left: 30%; animation-delay: 0s; background: var(--accent-blue);"></div>
+              <div class="orb" style="top: 50%; left: 60%; animation-delay: -1.5s; background: var(--accent-purple);">
+              </div>
+              <div class="orb" style="top: 70%; left: 20%; animation-delay: -3s; background: var(--accent-pink);"></div>
+            </div>
+            <div class="code-box">
+              <code>@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}</code>
+            </div>
+          </article>
+
+          <!-- Demo 4: Shimmer -->
+          <article class="demo-card reveal-item">
+            <div class="demo-card__header">
+              <h3 class="demo-card__title">Infinite Shimmer</h3>
+              <span class="demo-card__tag">linear-gradient</span>
+            </div>
+            <div class="demo-card__stage">
+              <div class="shimmer-box"></div>
+            </div>
+            <div class="code-box">
+              <code>background-size: 200% 100%;
+animation: shimmer 2s infinite;</code>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SCROLL ────────────────────────────────────────────────── -->
+    <section id="scroll" class="section">
+      <div class="container">
+        <div class="section-label">
+          <span class="label-mono">Module 03</span>
+          <h2 class="section-title">Scroll Orchestration</h2>
+        </div>
+
+        <div class="scroll-demo-list">
+          <div class="scroll-item reveal-item">
+            <div class="scroll-num">01</div>
+            <div>
+              <h4>Viewport Entry Detection</h4>
+              <p>Adding classes as elements enter the frames using IntersectionObserver.</p>
+            </div>
+          </div>
+          <div class="scroll-item reveal-item">
+            <div class="scroll-num">02</div>
+            <div>
+              <h4>Staggered Reveals</h4>
+              <p>Sequence animations using CSS delays to create a "wave" effect on load.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="container"
+      style="padding: 4rem 0; border-top: 1px solid var(--glass-border); text-align: center; color: var(--text-muted); font-size: 0.8rem;">
+      <p>&copy; <span id="year"></span> Interactive Website Animations. All rights reserved.</p>
+    </footer>
+
+  </main>
+
+  <!-- Add some specific card-only styles for these new demos -->
+  <style>
+    .glass-demo-el {
+      padding: 1.5rem 3rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      color: white;
+      font-weight: 600;
+      transition: 0.4s;
+    }
+
+    .demo-card:hover .glass-demo-el {
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.1);
+      transform: scale(1.05);
+    }
+
+    .shimmer-box {
+      width: 100%;
+      height: 60px;
+      margin: 0 2rem;
+      border-radius: 10px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+      background-size: 200% 100%;
+      animation: shimmer 1.5s infinite linear;
+    }
+
+    @keyframes shimmer {
+      from {
+        background-position: -100% 0;
+      }
+
+      to {
+        background-position: 100% 0;
+      }
+    }
+
+    .scroll-demo-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .scroll-item {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      padding: 2.5rem;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+    }
+
+    .scroll-num {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 800;
+      opacity: 0.2;
+      color: var(--accent-blue);
+    }
+  </style>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

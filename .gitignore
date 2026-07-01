@@ -1,0 +1,15 @@
+# IDE / System files
+.gemini/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+dist/
+build/
+
+# Local server logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
